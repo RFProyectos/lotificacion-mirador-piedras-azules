@@ -36,22 +36,22 @@ input[type=text],select{width:100%;min-height:48px;padding:10px 12px;border:1px 
 <body>
 <main>
 <h1>Tu lote en Mirador de Piedras Azules</h1>
-<p class="mut">Elige tu lote, calcula tu plan y agenda una videollamada para ver los lotes disponibles y los documentos legales.</p>
+<p class="mut">Lote de 200 m² con escrituras, calles de material selecto, cordón cuneta, abundante agua, energia electrica, internet y amenidades. Calcula tu plan y agenda una videollamada para ver los lotes disponibles y la autorización del Ministerio de Vivienda para el desarrollo del proyecto.</p>
 
 <section class="card">
 <h2>Elige tu lote</h2>
 <div class="chips" id="lots"></div>
 <h2>Tu plan de financiamiento</h2>
 <div class="row"><span>Precio del lote</span><b id="p1"></b></div>
-<div class="row"><span>Prima: 24 cuotas sin intereses</span><b id="p2"></b></div>
-<div class="row"><span>Saldo a financiar (10% anual)</span><b id="p3"></b></div>
-<div class="row"><span>Desde el mes 25: 156 cuotas de</span><b id="p4"></b></div>
+<div class="row"><span>Prima: 24 cuotas sin intereses. 100% a capital.</span><b id="p2"></b></div>
+<div class="row"><span>Saldo a financiar </span><b id="p3"></b></div>
+<div class="row"><span>Desde el mes 25: 156 cuotas de (consulte otros planes)</span><b id="p4"></b></div>
 <div class="row"><span>Total con prima e intereses</span><b id="p5"></b></div>
 </section>
 
 <section class="card">
 <h2>¿Y si abonas cada año?</h2>
-<p class="mut">Mueve la barra: un abono anual, por ejemplo con tu bono o remesa de diciembre, reduce el saldo y los intereses.</p>
+<p class="mut">Mueve la barra: un abono anual, por ejemplo con tu abono o remesa de diciembre, reduce el saldo y los intereses.</p>
 <label for="ab">Abono anual: <b id="abv">$0</b></label>
 <input id="ab" type="range" min="0" max="3000" step="250" value="0">
 <div class="big" id="sv">$0</div>
@@ -81,7 +81,7 @@ input[type=text],select{width:100%;min-height:48px;padding:10px 12px;border:1px 
 <p>También hay planes sin prima y/o con descuento por pronto pago.</p>
 <a class="btn alt" id="op" href="#" target="_blank" rel="noopener">Preguntar por otros planes</a>
 </section>
-<p class="mut">Tasa de 10% anual sobre saldo. Cifras aproximadas; las condiciones finales constan en el contrato. Reserva de lote con $150.</p>
+<p class="mut">Tasa de 10% anual sobre saldo. Cifras aproximadas; las condiciones finales constan en el contrato. Reserva de lote con tu primer cuota.</p>
 </main>
 <script>
 var WA="50375871281",PRICES=[18000,22000],PCT=0.28,N=156,R=0.1/12,li=0;
